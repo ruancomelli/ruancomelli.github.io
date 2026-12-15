@@ -87,6 +87,9 @@ social_media_card = "images/profile-hero.jpg"
 
 # display both the created and the updated dates
 post_listing_date = "both"
+date_formats = [
+    { lang = "pt", long = "d 'de' MMMM 'de' y", short = "d 'de' MMM 'de' y" },
+]
 
 # the color theme
 skin = "blue"
