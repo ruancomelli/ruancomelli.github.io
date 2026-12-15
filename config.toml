@@ -58,8 +58,6 @@ skip_anchor_prefixes = [
 [extra]
 show_selected_language_code_in_language_switcher = true
 
-use_cdn = true
-comment = true
 iine = true
 
 favicon = "images/favicon.ico"
@@ -75,11 +73,6 @@ social_media_card = "images/profile-hero.jpg"
 
 # display both the created and the updated dates
 post_listing_date = "both"
-
-# Projects
-projects_path = "projects/_index.md"
-# max_projects = 5
-# show_projects_first = true
 
 # the color theme
 skin = "blue"
