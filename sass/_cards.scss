@@ -1,0 +1,47 @@
+// Match project cards' look and hover effect to home page quick-link cards
+.cards .card {
+    border: 1px solid var(--divider-color);
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 3px 0px, rgba(0, 0, 0, 0.03) 0px 1px 2px 0px;
+    transition: all 0.3s ease;
+
+    .card-title {
+        transition: color 0.3s ease;
+    }
+
+    .card-description {
+        opacity: 0.75;
+        transition: color 0.3s ease, opacity 0.3s ease;
+    }
+
+    .card-image {
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: rgba(50, 50, 93, 0.4) 0px 6px 12px -2px, rgba(0, 0, 0, 0.4) 0px 3px 7px -3px;
+        color: var(--hover-color);
+
+        .card-title {
+            color: var(--hover-color);
+        }
+
+        .card-description {
+            color: var(--hover-color);
+            opacity: 0.9;
+        }
+
+        .card-image {
+            transform: scale(1.03);
+        }
+    }
+}
+
+[data-theme='dark'] .cards .card {
+    border-color: var(--divider-color);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+
+    &:hover {
+        box-shadow: rgba(0, 0, 0, 0.2) 0px 6px 12px -2px, rgba(0, 0, 0, 0.15) 0px 3px 7px -3px;
+    }
+}
