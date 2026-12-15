@@ -10,7 +10,7 @@ quick_navigation_buttons = true
 +++
 
 <a href="/about/resume" style="text-decoration: none; color: inherit; display: block;">
-{{ admonition(type="info", title="Résumé", text="📄 Click to view my complete professional profile.") }}
+{{< admonition type="info" title="Résumé" text="📄 Click to view my complete professional profile." />}}
 </a>
 
 <div class="intro" style="display:flex; gap:1.25rem; align-items:center; margin:0 0 1.25rem 0; flex-wrap:wrap;">

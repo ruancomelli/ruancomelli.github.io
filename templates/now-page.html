@@ -1,29 +1,23 @@
 {% extends "base.html" %} {% block main_content %} {%- set separator =
-config.extra.separator | default(value="•") -%} {%- set rel_attributes =
-macros_rel_attributes::rel_attributes() | trim -%} {%- set blank_target =
-macros_target_attribute::target_attribute(new_tab=config.markdown.external_links_target_blank)
--%} {# Get the now section to find other now pages #} {%- set now_section =
-get_section(path="now/_index.md") -%} {%- set now_pages = now_section.pages |
+config.extra.separator | default(value="•") -%} {# Get the now section to find other now pages #} {%- set now_section =
+get_section(path="now/_index.md", lang=lang) -%} {%- set now_pages = now_section.pages |
 sort(attribute="date") | reverse -%} {# Find current page index for display
 purposes #} {%- set current_index = 0 -%} {%- for p in now_pages -%} {%- if
 p.path == page.path -%} {%- set_global current_index = loop.index0 -%} {%- endif
 -%} {%- endfor -%} {# Use the formatted date as the page title #} {%- set
-page_title = macros_format_date::format_date(date=page.date, short=false,
-language_strings=language_strings) -%} {{
-macros_page_header::page_header(title=page_title) }}
+page_title %}{{< format_date date={page.date} short={false} />}}{% endset %}{%- set page_title = page_title | trim -%} {{<
+page_header title={page_title} />}}
 
 <div id="page-content">
   <main>
     {# Check if this is an old now page (not the latest) #} {%- set latest_page
     = now_pages | first -%} {%- if page.path != latest_page.path -%} {%- set
-    now_url = get_url(path="now") | safe -%}
+    now_url = get_url(path="now", lang=lang) | safe -%}
     <div class="admonition warning">
       <div class="admonition-icon admonition-icon-warning"></div>
       <div class="admonition-content">
         <strong class="admonition-title"
-          >{{ macros_translate::translate(key="now_page_old_warning",
-          default="This is an old now page", language_strings=language_strings)
-          }}</strong
+          >{{< translate key="now_page_old_warning" default="This is an old now page" />}}</strong
         >
         {%- if lang == "pt" -%}
         <p>
@@ -46,8 +40,7 @@ macros_page_header::page_header(title=page_title) }}
       <div class="admonition-icon admonition-icon-info"></div>
       <div class="admonition-content">
         <strong class="admonition-title"
-          >{{ macros_translate::translate(key="now_page_what_is_this",
-          default="What is this?", language_strings=language_strings) }}</strong
+          >{{< translate key="now_page_what_is_this" default="What is this?" />}}</strong
         >
         {%- if lang == "pt" -%}
         <p>
@@ -66,9 +59,8 @@ macros_page_header::page_header(title=page_title) }}
     </div>
     {%- endif -%} {# The replace pattern is used to enable arbitrary locations
     for the Table of Contents #} {# This is Philipp Oppermann's workaround:
-    https://github.com/getzola/zola/issues/584#issuecomment-474329637 #} {{
-    page.content | replace(from="<!-- toc -->", to=macros_toc::toc(page=page,
-    header=false, language_strings=language_strings)) | safe }}
+    https://github.com/getzola/zola/issues/584#issuecomment-474329637 #} {%- set toc_html %}{{< table_of_contents header={false} />}}{% endset -%} {{
+    page.content | safe | replace(from="<!-- toc -->", to=toc_html) | safe }}
   </main>
 </div>
 

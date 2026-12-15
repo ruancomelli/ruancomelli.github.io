@@ -37,11 +37,22 @@ external_links_class = "external"
 
 [markdown.highlighting]
 theme = "dracula"
+style = "class"
 
 [link_checker]
 skip_prefixes = [
-    # I don't know why, but my LinkedIn profile URL is flagged as invalid
-    "https://www.linkedin.com/in/ruancomelli/",
+    # LinkedIn returns HTTP 999 to automated link checkers
+    "https://www.linkedin.com/in/ruancomelli",
+    # Wikiwand returns HTTP 403 to automated link checkers
+    "https://www.wikiwand.com/",
+    # UFSC repository rejects Zola's HTTP client despite returning 200 OK
+    "https://repositorio.ufsc.br/",
+    # Wayback Machine frequently times out or rate-limits link checkers
+    "https://web.archive.org/",
+]
+skip_anchor_prefixes = [
+    # Sourcery restructured its docs page and removed the old section anchors
+    "https://docs.sourcery.ai/Code-Review/",
 ]
 
 [extra]

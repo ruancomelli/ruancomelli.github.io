@@ -1,16 +1,15 @@
 {% extends "base.html" %} {% block main_content %} {%- set separator =
 config.extra.separator | default(value="•") -%} {# Get the latest now page #}
 {%- set now_pages = section.pages | sort(attribute="date") | reverse -%} {%- set
-latest_page = now_pages | first -%} {{
-macros_page_header::page_header(title="Now") }} {# Show latest page content if
+latest_page = now_pages | first -%} {{<
+page_header title="Now" />}} {# Show latest page content if
 available #} {%- if latest_page -%} {# Add the now page explanation admonition
 #}
 <div class="admonition info">
   <div class="admonition-icon admonition-icon-info"></div>
   <div class="admonition-content">
     <strong class="admonition-title"
-      >{{ macros_translate::translate(key="now_page_what_is_this", default="What
-      is this?", language_strings=language_strings) }}</strong
+      >{{< translate key="now_page_what_is_this" default="What is this?" />}}</strong
     >
     {%- if lang == "pt" -%}
     <p>
@@ -32,8 +31,7 @@ available #} {%- if latest_page -%} {# Add the now page explanation admonition
 <h2 class="now-page-date-header" id="{{ latest_page.date }}">
   <a class="header-anchor no-hover-padding" href="#{{ latest_page.date }}" aria-label="Anchor link for: {{ latest_page.date }}"><span class="link-icon" aria-hidden="true"></span></a>
   <time datetime="{{ latest_page.date }}">
-    {{ macros_format_date::format_date(date=latest_page.date, short=false,
-     language_strings=language_strings) }}
+    {{< format_date date={latest_page.date} short={false} />}}
   </time>
 </h2>
 
@@ -50,8 +48,7 @@ available #} {%- if latest_page -%} {# Add the now page explanation admonition
     <li>
       <a href="{{ now_page.permalink | safe }}">
         <time datetime="{{ now_page.date }}">
-          {{ macros_format_date::format_date(date=now_page.date, short=false,
-          language_strings=language_strings) }}
+          {{< format_date date={now_page.date} short={false} />}}
         </time>
       </a>
     </li>
