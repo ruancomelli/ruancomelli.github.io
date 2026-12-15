@@ -48,6 +48,7 @@ index_format = "elasticlunr_json"
 [markdown]
 bottom_footnotes = true
 external_links_class = "external"
+github_alerts = true
 
 [markdown.highlighting]
 light_theme = "catppuccin-latte"
