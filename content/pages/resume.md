@@ -56,7 +56,7 @@ Or you can pick a PDF version to download:
 
 ## Canonical (Jan 2026 - Present)
 
-In January 2026, I joined [Canonical](https://canonical.com/) as a Software Engineer on the Ubuntu Foundations team, focusing on the Rust toolchain and Ubuntu distribution engineering.
+In January 2026, I joined [Canonical](https://canonical.com/) as a Software Engineer on the Ubuntu Runtimes team, focusing on the Rust toolchain and Ubuntu distribution engineering.
 
 Most of my day-to-day work revolves around keeping the Rust compiler and ecosystem up to date and reliable across Ubuntu releases, from current development releases back to LTS releases such as Jammy (22.04), Noble (24.04) and Resolute (26.04). This includes packaging and backporting new compiler versions alongside core tooling like `rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-src`, and `rust-miri`, as well as debugging build failures (FTBFS) and `autopkgtest` regressions across architectures including `x86_64`, `armhf`, `riscv64`, and WASI.
 
