@@ -129,15 +129,16 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 
 ## Skills
 
-- **Programming Languages:** Python (primary, extensive experience), Rust (actively learning, contributed [a PR to the Rust compiler](https://github.com/rust-lang/rust/pull/141521)), C/C++ (familiar), Shell scripting
-- **Operating Systems:** Linux (Ubuntu, 8+ years personal/professional), Windows (familiar)
+- **Programming Languages:** Python (extensive experience), Rust (production & toolchain maintenance), C/C++ & Go (familiar), Shell scripting (Bash)
+- **Systems & Packaging:** Ubuntu/Debian packaging (`dpkg`, `debuild`, `dh-cargo`, `lintian`), Rust toolchain (`rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-miri`), Launchpad, PPAs, `autopkgtest`, [Chisel](https://github.com/canonical/chisel-releases) (container slicing)
+- **Operating Systems:** Linux (Ubuntu, 9+ years personal/professional), Windows (familiar)
 - **AI & Data:** Agentic AI, RAG, MCP; Pydantic, PydanticAI, LangChain, LangSmith, LangGraph; LLM integration, prompt/context engineering, model evaluation; TensorFlow, PyTorch, OpenCV; NumPy, Pandas, Polars
 - **Backend & DevOps:** [UV](https://docs.astral.sh/uv/), Pipenv; Click, Typer, MkDocs, Sphinx; SQLAlchemy, Alembic; CI/CD, Git, GitHub, GitHub Actions, Pre-commit; FastAPI, Docker, GCP, AWS
 - **Code Quality & Testing:** Ruff, MyPy, Tree-sitter; Pytest, CodeCov, TDD; focus on type safety, maintainability, robust test coverage, and comprehensive documentation
 - **Architecture & Strategy:** Systems architecture, domain-driven design, modularization, API/service design, event-driven systems, product vision, prototyping & MVP development, user-centric design, metrics-driven decisions, emerging tech adoption, stakeholder collaboration
 - **Communication & Collaboration:** Clear verbal & written communication, async/sync collaboration, active listening, excellent mentor-level code reviews, user & dev documentation, meeting facilitation, cross-functional teamwork
 - **Mindset:** Critical thinking, adaptability, proactivity, continuous learning, positive attitude
-- **Open Source Projects:** Contributed to the [Rust compiler](https://github.com/rust-lang/rust/pull/141521). Created [Brag AI](https://www.ruancomelli.com/brag-ai/) (still v0.X!), a CLI tool that turns Git commits into polished achievements using LLMs. Open-sourced Master's deep learning research in [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
+- **Open Source Projects:** Contributed to the [Rust compiler](https://github.com/rust-lang/rust/pull/141521), Ubuntu/Debian packaging, and [Chisel slice definitions](https://github.com/canonical/chisel-releases). Created [Brag AI](https://www.ruancomelli.com/brag-ai/) (still v0.X!), a CLI tool that turns Git commits into polished achievements using LLMs. Open-sourced Master's deep learning research in [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
 - **Languages:** English (professional), Portuguese (native)
 
 ## Education

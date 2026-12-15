@@ -127,15 +127,16 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 
 ## Habilidades
 
-- **Linguagens de Programação:** Python (principal, extensa experiência), Rust (aprendendo ativamente, contribuí [um PR para o compilador Rust](https://github.com/rust-lang/rust/pull/141521)), C/C++ (familiar), Shell scripting
-- **Sistemas Operacionais:** Linux (Ubuntu, 8+ anos de uso pessoal/profissional), Windows (familiar)
+- **Linguagens de Programação:** Python (extensa experiência), Rust (produção e manutenção de toolchain), C/C++ e Go (familiar), Shell scripting (Bash)
+- **Sistemas & Empacotamento:** Empacotamento Ubuntu/Debian (`dpkg`, `debuild`, `dh-cargo`, `lintian`), toolchain Rust (`rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-miri`), Launchpad, PPAs, `autopkgtest`, [Chisel](https://github.com/canonical/chisel-releases) (container slicing)
+- **Sistemas Operacionais:** Linux (Ubuntu, 9+ anos de uso pessoal/profissional), Windows (familiar)
 - **IA & Dados:** Agentes de IA, RAG, MCP; Pydantic, PydanticAI, LangChain, LangSmith, LangGraph; integração com LLMs, engenharia de prompt/contexto, avaliação de modelos; TensorFlow, PyTorch, OpenCV; NumPy, Pandas, Polars
 - **Backend & DevOps:** [UV](https://docs.astral.sh/uv/), Pipenv; Click, Typer, MkDocs, Sphinx; SQLAlchemy, Alembic; CI/CD, Git, GitHub, GitHub Actions, Pre-commit; FastAPI, Docker, GCP, AWS
 - **Qualidade de Código & Testes:** Ruff, MyPy, Tree-sitter; Pytest, CodeCov, TDD; foco em type safety, mantenabilidade, cobertura robusta de testes e documentação completa
 - **Arquitetura & Estratégia:** Arquitetura de sistemas, design orientado a domínio, modularização, design de API/serviços, sistemas orientados a eventos, visão de produto, prototipagem & desenvolvimento de MVPs, design centrado no usuário, decisões baseadas em métricas, adoção de tecnologias emergentes, colaboração com stakeholders
 - **Comunicação & Colaboração:** Comunicação verbal e escrita clara, colaboração assíncrona e síncrona, escuta ativa, revisões de código excelentes, documentação para usuários e desenvolvedores, facilitação de reuniões, trabalho em equipe multifuncional
 - **Mentalidade:** Pensamento crítico, adaptabilidade, proatividade, aprendizado contínuo, atitude positiva
-- **Projetos Open Source:** Contribuí para o [compilador Rust](https://github.com/rust-lang/rust/pull/141521). Criei o [Brag AI](https://www.ruancomelli.com/brag-ai/) (ainda na versão v0.X!), uma ferramenta de linha de comando que transforma commits do Git em relatórios de contribuições usando LLMs. Disponibilizei a minha pesquisa mestrado como um projeto open-source no [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
+- **Projetos Open Source:** Contribuí para o [compilador Rust](https://github.com/rust-lang/rust/pull/141521), empacotamento Ubuntu/Debian e [definições de slices do Chisel](https://github.com/canonical/chisel-releases). Criei o [Brag AI](https://www.ruancomelli.com/brag-ai/) (ainda na versão v0.X!), uma ferramenta de linha de comando que transforma commits do Git em relatórios de contribuições usando LLMs. Disponibilizei a minha pesquisa de mestrado como um projeto open-source no [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
 - **Idiomas:** Inglês (profissional), Português (nativo)
 
 ## Educação
