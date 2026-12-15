@@ -2,7 +2,7 @@
 {%- set is_empty = empty or not (body is defined) -%}
 <div class="now-section-card{% if is_empty %} empty-section{% endif %}">
 <h2 id="{{ anchor_id }}">
-<a class="header-anchor no-hover-padding" href="#{{ anchor_id }}" aria-label="Anchor link for: {{ anchor_id }}"><span class="link-icon" aria-hidden="true"></span></a>
+{{< header_anchor id={anchor_id} />}}
 <span class="section-icon">{{ icon }}</span>{{ title }}
 </h2>
 {%- if body is defined %}
