@@ -52,7 +52,17 @@ Ou você pode baixar uma versão em PDF (em inglês):
 
 # Currículo completo
 
-<!-- TODO: adicionar currículo completo -->
+## Canonical (Jan 2026 - Presente)
+
+Em janeiro de 2026, entrei na [Canonical](https://canonical.com/) como Engenheiro de Software no time de Ubuntu Foundations, com foco na toolchain Rust e na engenharia do Ubuntu.
+
+Grande parte do meu dia a dia envolve manter o compilador e o ecossistema Rust atualizados e confiáveis nas diferentes versões do Ubuntu, desde versões em desenvolvimento até versões LTS como Jammy (22.04), Noble (24.04) e Resolute (26.04). Isso inclui empacotar e fazer backport de novas versões do compilador e de ferramentas da toolchain como `rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-src` e `rust-miri`, além de corrigir falhas de compilação (FTBFS) e regressões de `autopkgtest` em arquiteturas como `x86_64`, `armhf`, `riscv64` e WASI.
+
+Além da toolchain Rust, contribuo de forma ampla para o repositório do Ubuntu, desbloqueando migrações de pacotes, corrigindo bugs em pacotes Python, C/C++ e Go, gerenciando merge proposals e PPAs no Launchpad e enviando patches upstream para o Debian e projetos open-source. Também atuo na entrega de software para nuvem, criando e mantendo definições de slices do [Chisel](https://github.com/canonical/chisel-releases) para a toolchain Rust, viabilizando imagens mínimas de contêineres Ubuntu.
+
+Ao longo desse trabalho, também invisto em produtividade de engenharia e na comunidade: aprimorando ferramentas internas de automação de empacotamento e backport, integrando fluxos com IA/LLMs para revisões de código e análise de backports, escrevendo documentação oficial do Ubuntu, publicando atualizações no Ubuntu Discourse, mentorando colegas e avaliando entrevistas técnicas.
+
+<!-- TODO: adicionar restante do currículo completo -->
 <h1 style="text-align: center">
 🚧 Em Construção 🚧
 </h1>
@@ -69,21 +79,31 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 
 ## Experiência profissional
 
+### Engenheiro de Software
+
+**[Canonical](https://canonical.com/) • Jan 2026 - Presente**
+
+- Empacoto, atualizo e faço backport da toolchain Rust entre versões atuais e LTS do Ubuntu
+- Depuro e resolvo falhas de compilação (FTBFS) e regressões de `autopkgtest` em múltiplas arquiteturas
+- Contribuo para o repositório do Ubuntu desbloqueando migrações de pacotes, corrigindo bugs em pacotes Python, C/C++ e Go e enviando patches upstream para o Debian e projetos open-source
+- Crio e mantenho definições de slices do Chisel para a toolchain Rust, viabilizando imagens mínimas de contêineres Ubuntu
+- Evoluo ferramentas internas de automação de backport, integro fluxos com IA/LLMs para revisão de código e análise de diffs, escrevo documentação oficial do Ubuntu e avalio entrevistas técnicas
+
 ### Engenheiro de Software Sênior
 
-**[Intellectsoft](https://www.intellectsoft.net/) • Ago 2025 - Presente**
+**[Intellectsoft](https://www.intellectsoft.net/) • Ago 2025 - Jan 2026**
 
 - Projetei e implementei uma nova API para permitir comparação rápida de diferentes modelos de IA Generativa
 - Investiguei e resolvi problemas críticos nos sistemas backend de múltiplas aplicações existentes, permitindo o deploy de 5 aplicações, anteriormente bloqueadas, para produção
-- Atualmente desenvolvendo capacidades RAG para um agente de perguntas e respostas, incluindo construção de pipeline ETL, integração a um banco de dados vetorial e implementação da lógica de recuperação
+- Desenvolvi capacidades RAG para um agente de perguntas e respostas, incluindo construção de pipeline ETL, integração a um banco de dados vetorial e implementação da lógica de recuperação
 
 ### Engenheiro de Software Sênior
 
-**[Waivern](https://www.waivern.com/) • Fev 2025 - Presente** _(freelance)_
+**[Waivern](https://www.waivern.com/) • Fev 2025 - Jan 2026** _(freelance)_
 
 - Liderei o desenvolvimento inicial de [um framework open-source](https://github.com/waivern-compliance/waivern-compliance) para análise de conformidade com a GDPR e a Regulamentação Europeia sobre IA
 - Projetei um sistema modular de plugins para suportar extensibilidade em diversos casos de uso legais e técnicos
-- Atualmente atuando como consultor técnico: revisando design de sistemas, contribuindo seletivamente e ajudando com a direção de engenharia de longo prazo
+- Atuei como consultor técnico: revisando design de sistemas, contribuindo seletivamente e ajudando com a direção de engenharia de longo prazo
 
 ### Engenheiro de Software Sênior
 

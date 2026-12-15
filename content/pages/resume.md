@@ -54,7 +54,17 @@ Or you can pick a PDF version to download:
 
 # Full résumé
 
-<!-- TODO: add full résumé -->
+## Canonical (Jan 2026 - Present)
+
+In January 2026, I joined [Canonical](https://canonical.com/) as a Software Engineer on the Ubuntu Foundations team, focusing on the Rust toolchain and Ubuntu distribution engineering.
+
+Most of my day-to-day work revolves around keeping the Rust compiler and ecosystem up to date and reliable across Ubuntu releases, from current development releases back to LTS releases such as Jammy (22.04), Noble (24.04) and Resolute (26.04). This includes packaging and backporting new compiler versions alongside core tooling like `rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-src`, and `rust-miri`, as well as debugging build failures (FTBFS) and `autopkgtest` regressions across architectures including `x86_64`, `armhf`, `riscv64`, and WASI.
+
+Beyond the Rust toolchain, I contribute broadly to the Ubuntu archive, unblocking package migrations, fixing bugs across Python, C/C++, and Go packages, managing Launchpad merge proposals and PPAs, and sending patches upstream to Debian and open-source maintainers. I also work on cloud-native delivery, creating and maintaining [Chisel](https://github.com/canonical/chisel-releases) slice definitions for the Rust toolchain to enable minimal Ubuntu container images.
+
+Along the way, I enjoy investing in developer productivity and the broader community: improving internal packaging and backporting automation, integrating AI/LLM workflows into daily engineering tasks like code reviews and backport analysis, writing official Ubuntu documentation, sharing progress updates on Ubuntu Discourse, mentoring teammates, and helping evaluate technical candidates.
+
+<!-- TODO: add remaining sections of full résumé -->
 <h1 style="text-align: center">
 🚧 Under Construction 🚧
 </h1>
@@ -71,21 +81,31 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 
 ## Work experience
 
+### Software Engineer
+
+**[Canonical](https://canonical.com/) • Jan 2026 - Present**
+
+- Package, upgrade, and backport Rust toolchains across Ubuntu current and LTS releases
+- Debug and resolve package build failures (FTBFS) and `autopkgtest` regressions across multiple architectures
+- Contribute to the Ubuntu archive by unblocking package migrations, fixing bugs across Python, C/C++, and Go packages, and sending patches upstream to Debian and open-source projects
+- Create and maintain Chisel slice definitions for the Rust toolchain to enable minimal Ubuntu container images
+- Extend internal backporting automation, integrate AI/LLM workflows for code review and diff analysis, author official Ubuntu documentation, and evaluate technical interviews
+
 ### Senior Software Engineer
 
-**[Intellectsoft](https://www.intellectsoft.net/) • Aug 2025 - Present** _(contractor)_
+**[Intellectsoft](https://www.intellectsoft.net/) • Aug 2025 - Jan 2026** _(contractor)_
 
 - Designed and implemented a new API to enable quick comparison of different GenAI models
 - Investigated and resolved critical issues in the backend systems of multiple existing applications, enabling deployment of 5 previously blocked apps to production
-- Currently developing RAG capabilities for a QnA agent, including building an ETL pipeline, integrating a vector DB and implementing the retrieval logic
+- Developed RAG capabilities for a QnA agent, including building an ETL pipeline, integrating a vector DB and implementing the retrieval logic
 
 ### Senior Software Engineer
 
-**[Waivern](https://www.waivern.com/) • Feb 2025 - Present** _(freelance)_
+**[Waivern](https://www.waivern.com/) • Feb 2025 - Jan 2026** _(freelance)_
 
 - Led initial development of [an open-source framework](https://github.com/waivern-compliance/waivern-compliance) for GDPR/AI Act compliance analysis
 - Designed a modular plugin system to support extensibility across diverse legal and technical use cases
-- Currently advising as a technical consultant: reviewing system design, contributing selectively, and helping with the long-term engineering direction
+- Advised as a technical consultant: reviewed system design, contributed selectively, and helped guide the long-term engineering direction
 
 ### Senior Software Engineer
 
