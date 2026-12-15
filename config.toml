@@ -50,7 +50,8 @@ bottom_footnotes = true
 external_links_class = "external"
 
 [markdown.highlighting]
-theme = "dracula"
+light_theme = "catppuccin-latte"
+dark_theme = "dracula"
 style = "class"
 
 [link_checker]
