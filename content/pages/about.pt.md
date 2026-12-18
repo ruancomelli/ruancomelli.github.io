@@ -22,37 +22,8 @@ quick_navigation_buttons = true
 
 Nasci e ainda moro na bela cidade de [Florianópolis](https://www.wikiwand.com/pt/Florian%C3%B3polis), no sul do Brasil. Aqui, divido minha casa com meus dois chihuahuas ~loucos~ adoráveis, Jack e Bonnie, que orgulhosamente acreditam ser uma ameaça à sociedade.
 
-<!--
+Minha paixão por desenvolvimento de software começou na faculdade, durante a graduação e depois o mestrado em Engenharia Mecânica na [Universidade Federal de Santa Catarina (UFSC)](https://ufsc.br/). Duas disciplinas de Computação Científica me fisgaram, e logo me juntei a um grupo de pesquisa em mecânica dos fluidos computacional desenvolvendo simuladores numéricos em C++.
 
-Intro: Sou brasileiro, morando em Florianópolis, SC, Brasil.
+Desde então, trabalhei como engenheiro de software nas áreas de IA, qualidade de código e ferramentas para desenvolvedores - na [Elint](https://www.elint.io/en), [Sourcery](https://sourcery.ai/), [Waivern](https://www.waivern.com/) e [Intellectsoft](https://www.intellectsoft.net/). Hoje, sou Engenheiro de Software na [Canonical](https://canonical.com/) no time de Ubuntu Runtimes, com foco na toolchain Rust, manutenção do repositório do Ubuntu e slices de contêineres do [Chisel](https://github.com/canonical/chisel-releases).
 
-Fiz minha graduação e mestrado em Engenharia Mecânica na Universidade Federal de Santa Catarina (UFSC).
-
-Minha paixão por desenvolvimento de software começou na faculdade, quando estava cursando Engenharia Mecânica. Tivemos duas disciplinas de Computação Científica, e fiquei viciado. Logo me juntei a um grupo de pesquisa focado em dinâmica dos fluidos computacional, trabalhando com a linguagem de programação C++ ~excessivamente complexa~ poderosa.
-
-Trabalho como engenheiro de software há 5 anos, principalmente na área de IA e ferramentas para desenvolvedores - Sourcery, Elint, Waivern e agora <redacted>?
-
--->
-
-<!--
-### Resumo
-
-[1–3 frases concisas sobre quem você é e o que faz.]
-
-### Profissional
-
-- [Função atual e foco]
-- [Principais habilidades/tecnologias]
-- [1–2 conquistas notáveis]
-
-### Pessoal
-
-- [Interesses/hobbies]
-- [O que te motiva]
-
-### Contato
-
-- [Método de contato preferido]
--->
-
-<!-- TODO: adicionar informações de contato -->
+Se quiser ver o que estou fazendo no momento, dê uma olhada na minha página [/now](/pt/now) - ou confira meu [currículo](/pt/about/resume) para a trajetória profissional completa.

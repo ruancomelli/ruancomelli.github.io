@@ -16,7 +16,7 @@ Or you can download a PDF version:
         Résumé PDF (English)
     </h3>
     <p class="quick-link-description">
-        Professional experience and skills
+        Professional experience and skills • Last updated on Nov 5, 2025
     </p>
 </a>
 

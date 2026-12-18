@@ -22,37 +22,8 @@ quick_navigation_buttons = true
 
 I was born and still live in the beautiful city of [Florianópolis](https://www.wikiwand.com/en/articles/Florian%C3%B3polis), in the south of Brazil. Here, I share my home with my two ~crazy~ lovely chihuahuas, Jack and Bonnie, who truly and proudly believe they are a menace to society.
 
-<!--
+My passion for software development started in college while pursuing a Bachelor's and later a Master's in Mechanical Engineering at the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/). Two courses on Scientific Computing got me hooked, and I soon joined a research group in computational fluid dynamics writing numerical simulators in C++.
 
-Intro: I'm Brazilian, living in Florianópolis, SC, Brazil.
+Since then, I've worked as a software engineer across AI, code quality, and developer tools - at [Elint](https://www.elint.io/en), [Sourcery](https://sourcery.ai/), [Waivern](https://www.waivern.com/), and [Intellectsoft](https://www.intellectsoft.net/). Today, I'm a Software Engineer at [Canonical](https://canonical.com/) on the Ubuntu Runtimes team, where I focus on the Rust toolchain, Ubuntu archive maintenance, and [Chisel](https://github.com/canonical/chisel-releases) container slices.
 
-I did my Bachelor's and Master's in Mechanical Engineering at the Federal University of Santa Catarina (UFSC).
-
-My passion for software development started in college, when I was pursuing a Bachelor's degree in Mechanical Engineering. We had two courses on Scientific Computing, and I was hooked. I soon joined a research group focused on computational fluid dynamics, working with the ~overly complex~ powerful C++ programming language.
-
-I have worked as a software engineer for the past 5 years, mostly in the AI and developer tools space - Sourcery, Elint, Waivern and now <redacted>?
-
--->
-
-<!--
-### Summary
-
-[1–3 concise sentences about who you are and what you do.]
-
-### Professional
-
-- [Current role and focus]
-- [Core skills/tech]
-- [1–2 notable achievements]
-
-### Personal
-
-- [Interests/hobbies]
-- [What motivates you]
-
-### Contact
-
-- [Preferred contact method]
--->
-
-<!-- TODO: add contact info -->
+If you'd like to see what I'm up to right now, check out my [/now](/now) page - or head over to my [résumé](/about/resume) for the full professional background.

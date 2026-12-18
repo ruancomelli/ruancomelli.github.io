@@ -16,7 +16,7 @@ Ou você pode baixar uma versão em PDF (em inglês):
         Currículo PDF (Inglês)
     </h3>
     <p class="quick-link-description">
-        Experiência profissional e habilidades
+        Experiência profissional e habilidades • Última atualização em 5 de nov. de 2025
     </p>
 </a>
 
