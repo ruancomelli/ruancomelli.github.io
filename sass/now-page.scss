@@ -76,6 +76,20 @@
         }
     }
 
+    a.spotify-card-link {
+        display: inline-block;
+        border-bottom: none;
+
+        &:hover {
+            background-color: transparent;
+        }
+    }
+
+    .spotify-card-caption {
+        font-size: 0.85rem;
+        opacity: 0.8;
+    }
+
     // Strong text styling
     strong {
         color: var(--text-color);

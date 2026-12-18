@@ -27,6 +27,26 @@ available #} {%- if latest_page -%} {# Add the now page explanation admonition
   </div>
 </div>
 
+{# Persistent live Spotify Now Playing card #}
+<div class="now-section-card">
+  <h2 id="listening">
+    {{< header_anchor id="listening" />}}
+    <span class="section-icon">🎵</span>{%- if lang == "pt" -%}Ouvindo{%- else -%}Listening{%- endif -%}
+  </h2>
+  <p>
+    <a class="spotify-card-link" href="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?redirect=true" target="_blank" rel="noopener noreferrer">
+      {{< dual_theme_image light_src="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?theme=light" dark_src="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?theme=dark" alt="Spotify Now Playing" />}}
+    </a>
+  </p>
+  <p class="spotify-card-caption">
+    {%- if lang == "pt" -%}
+    Atualizado ao vivo via <a href="/pt/spotify-now-playing">spotify-now-playing</a>.
+    {%- else -%}
+    Updated live via <a href="/spotify-now-playing">spotify-now-playing</a>.
+    {%- endif -%}
+  </p>
+</div>
+
 {# Display the date of the latest now page #}
 <h2 class="now-page-date-header" id="{{ latest_page.date }}">
   {{< header_anchor id={latest_page.date} />}}
