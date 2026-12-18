@@ -17,59 +17,36 @@ Welcome to my personal website's repository! This is where I showcase my project
 
 ## ✨ Features
 
-Currently, the website is under construction. Here are some of the features it currently has:
-
 <div align="center">
 <table>
   <tr>
     <td><b>Design & UX</b></td>
     <td>
       🎨 Modern, responsive design •
-      🌙 Dark mode support
+      🌙 Dark mode support •
+      ⚡ Fast static generation with Zola
+    </td>
+  </tr>
+  <tr>
+    <td><b>Content</b></td>
+    <td>
+      📝 Blog posts & micro-posts (Bits) •
+      🚀 Project showcase •
+      🌱 <code>/now</code> status page •
+      📄 Bilingual résumé
     </td>
   </tr>
   <tr>
     <td><b>Technical</b></td>
     <td>
       🔍 Full-text search •
-      🌐 Multi-language support (English and Portuguese)
+      🌐 Multi-language support (English and Portuguese) •
+      💬 Giscus comments •
+      📡 RSS/Atom feeds
     </td>
   </tr>
 </table>
 </div>
-
-And here are some of the features I plan to add in the future:
-
-<div align="center">
-<table>
-  <tr>
-    <td><b>Design & UX</b></td>
-    <td>
-      📱 Mobile-friendly layout •
-      ⚡ Blazing fast performance
-    </td>
-  </tr>
-  <tr>
-    <td><b>Content</b></td>
-    <td>
-      📝 Blog posts •
-      🗣️ Talks and presentations •
-      🚀 Project showcase •
-      🎵 Spotify integration
-    </td>
-  </tr>
-  <tr>
-    <td><b>Technical</b></td>
-    <td>
-      📊 GitHub stats and badges •
-      📱 Social media cards •
-      🔎 SEO optimization
-    </td>
-  </tr>
-</table>
-</div>
-
-... and whatever else I can think of!
 
 ## 🛠️ Tech Stack
 
