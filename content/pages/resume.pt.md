@@ -128,15 +128,16 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 ## Habilidades
 
 - **Linguagens de Programação:** Python (extensa experiência), Rust (produção e manutenção de toolchain), C/C++ e Go (familiar), Shell scripting (Bash)
-- **Sistemas & Empacotamento:** Empacotamento Ubuntu/Debian (`dpkg`, `debuild`, `dh-cargo`, `lintian`), toolchain Rust (`rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-miri`), Launchpad, PPAs, `autopkgtest`, [Chisel](https://github.com/canonical/chisel-releases) (container slicing)
+- **Sistemas & Empacotamento:** Empacotamento Ubuntu/Debian (`dpkg`, `debuild`, `dh-cargo`, `lintian`), toolchain Rust (`rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-src`, `rust-miri`), [Launchpad](https://launchpad.net/~ruancomelli), PPAs, `autopkgtest`, [Chisel](https://github.com/canonical/chisel-releases) (container slicing)
+- **Ecossistema Rust:** [clap](https://docs.rs/clap), [Ratatui](https://ratatui.rs/), [Crossterm](https://docs.rs/crossterm), [dialoguer](https://docs.rs/dialoguer); [Tokio](https://tokio.rs/), [Reqwest](https://docs.rs/reqwest), [Serde](https://serde.rs/), [thiserror](https://docs.rs/thiserror), [anyhow](https://docs.rs/anyhow), [tracing](https://docs.rs/tracing); [PyO3](https://pyo3.rs/), [Maturin](https://www.maturin.rs/); [Clippy](https://doc.rust-lang.org/clippy/), [rustfmt](https://rust-lang.github.io/rustfmt/), [cargo-audit](https://rustsec.org/), [cargo-deny](https://embarkstudios.github.io/cargo-deny/), [assert_cmd](https://docs.rs/assert_cmd) (veja [thermite](https://github.com/canonical/thermite) e [gitree](https://github.com/ruancomelli/gitree))
 - **Sistemas Operacionais:** Linux (Ubuntu, 9+ anos de uso pessoal/profissional), Windows (familiar)
-- **IA & Dados:** Agentes de IA, RAG, MCP; Pydantic, PydanticAI, LangChain, LangSmith, LangGraph; integração com LLMs, engenharia de prompt/contexto, avaliação de modelos; TensorFlow, PyTorch, OpenCV; NumPy, Pandas, Polars
-- **Backend & DevOps:** [UV](https://docs.astral.sh/uv/), Pipenv; Click, Typer, MkDocs, Sphinx; SQLAlchemy, Alembic; CI/CD, Git, GitHub, GitHub Actions, Pre-commit; FastAPI, Docker, GCP, AWS
-- **Qualidade de Código & Testes:** Ruff, MyPy, Tree-sitter; Pytest, CodeCov, TDD; foco em type safety, mantenabilidade, cobertura robusta de testes e documentação completa
+- **IA & Dados:** Agentes de IA, RAG, MCP; [Pydantic](https://docs.pydantic.dev/), [Pydantic AI](https://ai.pydantic.dev/), [LangChain](https://www.langchain.com/), [LangSmith](https://www.langchain.com/langsmith), [LangGraph](https://www.langchain.com/langgraph); integração com LLMs, engenharia de prompt/contexto, avaliação de modelos; [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [AutoKeras](https://autokeras.com/), PyTorch, OpenCV; [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/), [Pandera](https://pandera.readthedocs.io/), Polars
+- **Backend & DevOps:** [uv](https://docs.astral.sh/uv/), Pipenv; Click, [Typer](https://typer.tiangolo.com/), [Rich](https://rich.readthedocs.io/), [MkDocs](https://www.mkdocs.org/), Sphinx; [SQLAlchemy](https://www.sqlalchemy.org/), Alembic; CI/CD, Git, GitHub, GitHub Actions, Pre-commit; FastAPI, Docker, GCP, AWS
+- **Qualidade de Código & Testes:** [Ruff](https://docs.astral.sh/ruff/), [Mypy](https://mypy.readthedocs.io/), Tree-sitter; [Pytest](https://docs.pytest.org/), CodeCov, TDD; foco em type safety, mantenabilidade, cobertura robusta de testes e documentação completa
 - **Arquitetura & Estratégia:** Arquitetura de sistemas, design orientado a domínio, modularização, design de API/serviços, sistemas orientados a eventos, visão de produto, prototipagem & desenvolvimento de MVPs, design centrado no usuário, decisões baseadas em métricas, adoção de tecnologias emergentes, colaboração com stakeholders
 - **Comunicação & Colaboração:** Comunicação verbal e escrita clara, colaboração assíncrona e síncrona, escuta ativa, revisões de código excelentes, documentação para usuários e desenvolvedores, facilitação de reuniões, trabalho em equipe multifuncional
 - **Mentalidade:** Pensamento crítico, adaptabilidade, proatividade, aprendizado contínuo, atitude positiva
-- **Projetos Open Source:** Contribuí para o [compilador Rust](https://github.com/rust-lang/rust/pull/141521), empacotamento Ubuntu/Debian e [definições de slices do Chisel](https://github.com/canonical/chisel-releases). Criei o [Brag AI](https://www.ruancomelli.com/brag-ai/) (ainda na versão v0.X!), uma ferramenta de linha de comando que transforma commits do Git em relatórios de contribuições usando LLMs. Disponibilizei a minha pesquisa de mestrado como um projeto open-source no [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
+- **Projetos Open Source:** Contribuí para o [compilador Rust](https://github.com/rust-lang/rust/pull/141521), empacotamento Ubuntu/Debian ([Launchpad](https://launchpad.net/~ruancomelli)), [thermite](https://github.com/canonical/thermite) (CLI em Rust para empacotamento da toolchain Rust no Ubuntu), [definições de slices do Chisel](https://github.com/canonical/chisel-releases), [devpack-for-rust](https://github.com/canonical/devpack-for-rust) e [lpcli](https://github.com/canonical/lpcli). Criei o [gitree](https://github.com/ruancomelli/gitree) (CLI em Rust para fluxos com git worktree), o [Brag AI](https://www.ruancomelli.com/brag-ai/) (CLI em Python com LLMs para brag documents) e o [spotify-now-playing](https://github.com/ruancomelli/spotify-now-playing) (Go). Disponibilizei a minha pesquisa de mestrado como projeto open-source no [Boiling Learning](https://github.com/ruancomelli/boiling-learning).
 - **Idiomas:** Inglês (profissional), Português (nativo)
 
 ## Educação
@@ -146,7 +147,7 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 **[Universidade Federal de Santa Catarina](https://en.ufsc.br/) • 2019 - 2023**
 
 - Construí e treinei Redes Neurais Convolucionais (CNNs) otimizadas com AutoML para estimativa de fluxo de calor em ebulição em piscina com 200.000+ imagens
-- Reduzi o erro de predição em 73–80% com modelos até 96% menores que o estado-da-arte
+- Reduzi o erro de predição em 73-80% com modelos até 96% menores que o estado da arte anterior
 - Publicado na Applied Thermal Engineering da Elsevier: [Artigo](https://doi.org/10.1016/j.applthermaleng.2024.124040) | [Dissertação](https://repositorio.ufsc.br/bitstream/handle/123456789/249851/PEMC2305-D.pdf)
 
 ### Graduação em Engenharia Mecânica
@@ -154,3 +155,12 @@ Ruan Cardoso Comelli • [LinkedIn](https://www.linkedin.com/in/ruancomelli) •
 **[Universidade Federal de Santa Catarina](https://en.ufsc.br/) • 2014 - 2018**
 
 - Trabalhei como pesquisador júnior por 2,5 anos, desenvolvendo simuladores numéricos em C++ para mecânica de fluidos computacional
+
+## Palestras
+
+| Evento | Palestra | Idioma | Ano | Links | Descrição |
+| --- | --- | --- | --- | --- | --- |
+| [PyNE2023](https://2023.pythonnordeste.org/) | **Construindo um assistente de código utilizando LLMs** | PT-BR | 2023 | [Gravação](https://www.youtube.com/watch?v=tRblTqqqJ04) | Padrões práticos e ferramentas para construir um assistente de código com LLMs. |
+| [PyBR2022](https://2022.pythonbrasil.org.br/) | **Refatoração: boas práticas e automação** | PT-BR | 2022 | [Gravação](https://www.youtube.com/watch?v=DNsWPcGgi3c) | Boas práticas de refatoração e como automatizá-las. |
+
+_TO-DO: dar palestras em inglês!_
