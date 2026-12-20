@@ -26,7 +26,7 @@ jobs:
           submodules: recursive
 
       - name: Install Zola
-        run: sudo snap install --edge zola
+        uses: jdx/mise-action@v5
 
       - name: Build site
         run: zola build
