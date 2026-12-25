@@ -1,2 +1,18 @@
 [tools]
 zola = "0.23.6"
+
+[tasks.serve]
+description = "Serve the site locally with live reload"
+run = "zola serve"
+
+[tasks.build]
+description = "Build the site into public/"
+run = "zola build"
+
+[tasks.check]
+description = "Validate the site and check links"
+run = "zola check"
+
+[tasks.clean]
+description = "Remove the generated public/ directory"
+run = "rm -rf public"
