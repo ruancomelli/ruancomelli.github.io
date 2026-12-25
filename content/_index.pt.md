@@ -25,16 +25,6 @@ Aqui, eu compartilho pensamentos, experiências e ideias sobre desenvolvimento d
     </p>
 </a>
 
-<a href="/pt/bits" class="quick-link-card">
-    <h3 class="quick-link-title">
-        <span class="quick-link-icon">💡</span>
-        Bits
-    </h3>
-    <p class="quick-link-description">
-        Pensamentos rápidos e micro-posts
-    </p>
-</a>
-
 <a href="/pt/projects" class="quick-link-card">
     <h3 class="quick-link-title">
         <span class="quick-link-icon">🚀</span>

@@ -110,7 +110,6 @@ show_remote_source = true
 menu = [
     { name = "home", url = "/", trailing_slash = false },
     { name = "blog", url = "blog", trailing_slash = true },
-    { name = "bits", url = "bits", trailing_slash = true },
     { name = "archive", url = "archive", trailing_slash = true },
     { name = "tags", url = "tags", trailing_slash = true },
     { name = "projects", url = "projects", trailing_slash = true },

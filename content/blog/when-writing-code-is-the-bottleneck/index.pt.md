@@ -2,6 +2,7 @@
 title = "Agentes de código quando escrever código é o gargalo"
 date = 2025-10-08
 description = "Hoje percebi como agentes de código podem ser úteis quando escrever código _é_ o gargalo"
+aliases = ["/pt/bits/when-writing-code-is-the-bottleneck/"]
 
 [taxonomies]
 tags = ["Bits", "Trabalho Remoto", "Desenvolvimento de Software", "IA", "LLM", "Agentes de Código"]

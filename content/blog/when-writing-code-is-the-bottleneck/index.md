@@ -3,6 +3,7 @@ title = "Coding agents when writing code is the bottleneck"
 date = 2025-10-08
 updated = 2025-10-24
 description = "Today I realized how useful coding agents can be when writing code _is_ the bottleneck"
+aliases = ["/bits/when-writing-code-is-the-bottleneck/"]
 
 [taxonomies]
 tags = ["Bits", "Remote Work", "Software Development", "AI", "LLM", "Coding Agents"]

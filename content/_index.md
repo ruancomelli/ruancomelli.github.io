@@ -25,16 +25,6 @@ Here I share thoughts, experiences, and insights about software development, tec
     </p>
 </a>
 
-<a href="/bits" class="quick-link-card">
-    <h3 class="quick-link-title">
-        <span class="quick-link-icon">💡</span>
-        Bits
-    </h3>
-    <p class="quick-link-description">
-        Quick thoughts and micro-posts
-    </p>
-</a>
-
 <a href="/projects" class="quick-link-card">
     <h3 class="quick-link-title">
         <span class="quick-link-icon">🚀</span>

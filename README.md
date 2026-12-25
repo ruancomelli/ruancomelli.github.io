@@ -30,7 +30,7 @@ Welcome to my personal website's repository! This is where I showcase my project
   <tr>
     <td><b>Content</b></td>
     <td>
-      📝 Blog posts & micro-posts (Bits) •
+      📝 Blog posts •
       🚀 Project showcase •
       🌱 <code>/now</code> status page •
       📄 Bilingual résumé
