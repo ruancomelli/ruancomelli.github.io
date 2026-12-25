@@ -5,6 +5,9 @@ weight = 4
 
 [taxonomies]
 tags = ["Rust", "Git", "CLI", "Open Source"]
+
+[extra]
+local_image = "projects/gitree/gitree-hero.jpeg"
 +++
 
 A native `git worktree` workflow CLI written in Rust that implements a bare-clone + worktree layout, giving every branch its own clean sibling directory without replacing regular `git` commands.

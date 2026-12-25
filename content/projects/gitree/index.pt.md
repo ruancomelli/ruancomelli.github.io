@@ -5,6 +5,9 @@ weight = 4
 
 [taxonomies]
 tags = ["Rust", "Git", "CLI", "Open Source"]
+
+[extra]
+local_image = "projects/gitree/gitree-hero.jpeg"
 +++
 
 Uma CLI em Rust para fluxos de trabalho com `git worktree` baseada em repositório *bare*, onde cada branch vive em seu próprio diretório irmão sem substituir os comandos tradicionais do `git`.
