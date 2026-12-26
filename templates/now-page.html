@@ -1,4 +1,11 @@
-{% extends "base.html" %} {% block main_content %} {%- set separator =
+{% extends "base.html" %} {% block main_content %}
+{%- if not page.title -%}
+  {{ throw(message="Now page '" ~ page.relative_path ~ "' is missing required front matter: title") }}
+{%- endif -%}
+{%- if not page.description -%}
+  {{ throw(message="Now page '" ~ page.relative_path ~ "' is missing required front matter: description") }}
+{%- endif -%}
+{%- set separator =
 config.extra.separator | default(value="•") -%} {# Get the now section to find other now pages #} {%- set now_section =
 get_section(path="now/_index.md", lang=lang) -%} {%- set now_pages = now_section.pages |
 sort(attribute="date") | reverse -%} {# Find current page index for display

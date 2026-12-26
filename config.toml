@@ -142,6 +142,7 @@ socials = [
     { name = "linkedin", url = "https://www.linkedin.com/in/ruancomelli/", icon = "linkedin" },
 ]
 feed_icon = true
+full_content_in_feed = true
 footer_menu = [
     # { url = "about", name = "about", trailing_slash = true },
     # { url = "privacy", name = "privacy", trailing_slash = true },
